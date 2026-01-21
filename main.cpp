@@ -150,7 +150,7 @@ void exec_command(const Command &c)
             close(fd);
         }
 
-        // Now run built-ins in child too!
+        // Now run built-ins in child too
         if (run_builtin(c))
         {
             exit(0); // built-in succeeded
